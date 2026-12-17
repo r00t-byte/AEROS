@@ -149,7 +149,6 @@ Open `http://localhost:5173`. If the backend on port `4000` is not running, AERO
 
 ```bash
 cd server
-cp .env.example .env
 ```
 
 Edit `server/.env` if your PostgreSQL credentials differ:
